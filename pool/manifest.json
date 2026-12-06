@@ -1,0 +1,256 @@
+{
+  "generatedAt": 1796576960587,
+  "generatedIso": "2026-12-06T17:09:20.587Z",
+  "count": 1341,
+  "byProtocol": {
+    "http": 972,
+    "socks5": 369
+  },
+  "files": [
+    {
+      "name": "all.txt",
+      "bytes": 36083,
+      "sha256": "08e741fe09d56e7a5db33f4f14f22331815e2f7d727bc98905b82fc844b1d370"
+    },
+    {
+      "name": "http.txt",
+      "bytes": 25573,
+      "sha256": "d34e3c969e7477867fd7e03da1400488ff3aeccd2aecf724119f33feef0dad36"
+    },
+    {
+      "name": "socks4.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "name": "socks5.txt",
+      "bytes": 10510,
+      "sha256": "6ba5e8c90e52b1629649d4255a2cd88c01452cbd3e7925f53586c6dc7917552f"
+    },
+    {
+      "name": "top1000.txt",
+      "bytes": 26948,
+      "sha256": "8df35d3682d44708c4395c656f01a0c641d35afce03e36c7d506261f14e98f13"
+    },
+    {
+      "name": "top100.txt",
+      "bytes": 2707,
+      "sha256": "e6162092de581bcacd3bc49040a3ce49a7bb1bf2db3eff1a8b6735d841cb41fb"
+    },
+    {
+      "name": "proxies.json",
+      "bytes": 511153,
+      "sha256": "1385d063f19b9c3424e6ae4a946adf3fc1b1f8535e51d4905ec4893d4ef81509"
+    },
+    {
+      "name": "country/US.txt",
+      "bytes": 6125,
+      "sha256": "d6b7306759ac675ffcfdd97d251816ef62e46fc2410bb9706d356c4cb0f4914c"
+    },
+    {
+      "name": "country/ID.txt",
+      "bytes": 5434,
+      "sha256": "246ee909d25012bb9f3b7f053c22b6be866f6a484e3ddd868a5364eaa6fa82ac"
+    },
+    {
+      "name": "country/NL.txt",
+      "bytes": 1589,
+      "sha256": "71e08793fe87af7d1af749b4928a0dd47f655c6b367c32c6772efe3b353820f4"
+    },
+    {
+      "name": "country/CA.txt",
+      "bytes": 1581,
+      "sha256": "e3ac0e6a5fbef29f54ae4fcd2c699b1d9392d9a44938b207c9269e31bf8a5792"
+    },
+    {
+      "name": "country/MX.txt",
+      "bytes": 1156,
+      "sha256": "023660f47fc2cdefe11ebb5d050b30dbdb87d14b1afb384c4340c32513740393"
+    },
+    {
+      "name": "country/SG.txt",
+      "bytes": 1126,
+      "sha256": "185dcbeefd675af5ec8bbf68921b135038bbb2b9a7711415ce0a486cf9b2bcc4"
+    },
+    {
+      "name": "country/AU.txt",
+      "bytes": 1089,
+      "sha256": "9b4285116ceb73b4cbc5f30a151489f1fe9a389751e1c14feae6ba429a017ab3"
+    },
+    {
+      "name": "country/BR.txt",
+      "bytes": 1077,
+      "sha256": "921d711d808f3d163fec70ac3149204ae9435f2ba4624e68faf676d8f4e2b84d"
+    },
+    {
+      "name": "country/DE.txt",
+      "bytes": 1014,
+      "sha256": "2382cc192f288dd648f6dcb66b72a91e61974a81cae8c7162454abffdd0be94d"
+    },
+    {
+      "name": "country/RU.txt",
+      "bytes": 988,
+      "sha256": "af55e19514536fa4f704fd66d3b625772987fcea42af958a42a62aad954551eb"
+    },
+    {
+      "name": "country/HK.txt",
+      "bytes": 957,
+      "sha256": "89e6a41dc8fc55a3c359431c263953116a3dfe3f83c91dff797c9178769dfdbc"
+    },
+    {
+      "name": "country/IN.txt",
+      "bytes": 896,
+      "sha256": "4dd4dc615ff0a5fa0f4d6eff5a24b674ed5872bafaf31957dc397e1370bcf519"
+    },
+    {
+      "name": "country/PH.txt",
+      "bytes": 910,
+      "sha256": "b13ff09e3a4adc71aa25c9e103aa6019ca95612ed7da785527a25ff16a2f093d"
+    },
+    {
+      "name": "country/JP.txt",
+      "bytes": 851,
+      "sha256": "aaca33a48879ef8793640de636ab0296e8162459a77c5a75bad2130470d92089"
+    },
+    {
+      "name": "country/TH.txt",
+      "bytes": 712,
+      "sha256": "b7b71a9635f2eaf3cdad2c40642b1a3b896744fb1a377e163db93635c7e21d7f"
+    },
+    {
+      "name": "country/IL.txt",
+      "bytes": 710,
+      "sha256": "1b21438414a41ecdce0971e75a82850d91073b315663465f960df70c8f3e4a10"
+    },
+    {
+      "name": "country/ES.txt",
+      "bytes": 719,
+      "sha256": "5df101711cf1c96695ae1fa745c6160949eed9dd86be9609bdcd2db93d2302eb"
+    },
+    {
+      "name": "country/ZA.txt",
+      "bytes": 639,
+      "sha256": "fa41943ad8ef0e33bbf121448d73cc32f48ce94bcd51f3729510e46e699738df"
+    },
+    {
+      "name": "country/BD.txt",
+      "bytes": 636,
+      "sha256": "2fa51713e1358b66bcb8c2d08d19173c71343e779eb06bd45289510e7e6e121c"
+    },
+    {
+      "name": "country/TR.txt",
+      "bytes": 582,
+      "sha256": "bd114db550e34d4433cd33967448915f6a7b8918015e5cf696bc4d8fcbd775b9"
+    },
+    {
+      "name": "country/CO.txt",
+      "bytes": 537,
+      "sha256": "b4205722f6de02e336aee68324c1549f54e04ffa6f78df24643955a37547a256"
+    },
+    {
+      "name": "country/GB.txt",
+      "bytes": 457,
+      "sha256": "533eab999e349e32f6f8b1e39992300b9278fa65666e40117ef81f42f7a5e4b5"
+    },
+    {
+      "name": "country/KR.txt",
+      "bytes": 464,
+      "sha256": "663181062cb2b9d22d56eb15ae239e06582f310630d95e929760d312427954db"
+    },
+    {
+      "name": "country/PK.txt",
+      "bytes": 465,
+      "sha256": "77955fccd6c31a7177d3aa1c46f3cb700dbea8d1e66165abf2d091865c4bff13"
+    },
+    {
+      "name": "country/CN.txt",
+      "bytes": 440,
+      "sha256": "50a81de464bf4871041b73512bff4132108e6fb22d53a8827e6f05f107e29797"
+    },
+    {
+      "name": "country/EC.txt",
+      "bytes": 384,
+      "sha256": "af5d2986a247be5506c089d71af6a23c51c5ba30883c9e9e504d84aa43545406"
+    },
+    {
+      "name": "country/IE.txt",
+      "bytes": 416,
+      "sha256": "96eea74530887888f2244069db172741cf50d8893f85de72e662d0e8256338cd"
+    },
+    {
+      "name": "country/CM.txt",
+      "bytes": 286,
+      "sha256": "76ab7b1c8777723efe3a2393b44e1906058ac18d2acc49769cb76c18ab49b893"
+    },
+    {
+      "name": "country/VE.txt",
+      "bytes": 246,
+      "sha256": "3bac010870349b04dad0008d365c1a907a3dea55d0a1094ce616c801f56c3cfa"
+    },
+    {
+      "name": "country/SE.txt",
+      "bytes": 212,
+      "sha256": "c0d5ee1f1669fb52d73449ecefba6ce11ce5e8567336638cd65216c44bf5cadd"
+    },
+    {
+      "name": "country/UA.txt",
+      "bytes": 219,
+      "sha256": "9fe582108dc7276e13d1ccd1c39ba5be267648c6ec79f2df23dc271e55a3a150"
+    },
+    {
+      "name": "country/KH.txt",
+      "bytes": 223,
+      "sha256": "c203de0175705c22d42db07e7ae2030a52331a5c95037c688e3f10300c4241fc"
+    },
+    {
+      "name": "country/VN.txt",
+      "bytes": 187,
+      "sha256": "1805e32c893eef2b866a023b08949be7911aef1d4c7cda0169ca2da706d1c727"
+    },
+    {
+      "name": "country/MY.txt",
+      "bytes": 196,
+      "sha256": "eb60304c6f878c6d091a32b33059f07876d0ba4c9ff4a3550c1a11ed83fef6d2"
+    },
+    {
+      "name": "country/DO.txt",
+      "bytes": 150,
+      "sha256": "92b859b73aeb017197863e697cff901ca24e47341d1b41c236617be4a56743c8"
+    },
+    {
+      "name": "country/FR.txt",
+      "bytes": 162,
+      "sha256": "09176d6764d5b08f30431e56eee2b94aff00bf7791954bb76731054a145851e3"
+    },
+    {
+      "name": "country/IR.txt",
+      "bytes": 129,
+      "sha256": "3a09b23c76a12fe91d875d246f10b16509a89e3fe368f4c41e9e0c58ffea9b2c"
+    },
+    {
+      "name": "country/CL.txt",
+      "bytes": 128,
+      "sha256": "58ffd583ab5531bc53dda7d66ef76ebfc69636e330f2b388224e17c60f4f4cd5"
+    },
+    {
+      "name": "country/SY.txt",
+      "bytes": 132,
+      "sha256": "e09d2587ada438c287f841b93c7d515e4587d885d94120774732ff59fa085db8"
+    },
+    {
+      "name": "country/AR.txt",
+      "bytes": 128,
+      "sha256": "5d188552edaffd74d03b2e4061e56bdb60d59ddeec63a83345bceecf9d686aad"
+    },
+    {
+      "name": "country/LY.txt",
+      "bytes": 129,
+      "sha256": "d1140b43af47a500bdb500d8b33b79fdf246f34f79c902e222f0d3701c80636b"
+    },
+    {
+      "name": "stats.json",
+      "bytes": 4215,
+      "sha256": "6b96d40101014a25751f968dce3f8418a8b3662dcea4194bd0d68188dedc0e77"
+    }
+  ]
+}

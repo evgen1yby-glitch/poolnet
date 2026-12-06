@@ -1,0 +1,475 @@
+{
+  "created_at": "2026-12-06T11:38:59.253674+00:00",
+  "generation": "gen-6a1495f774d5",
+  "payloads": [
+    {
+      "name": "verified-xray.base64",
+      "nodes": 98,
+      "sha256": "5d8e10bec0afe2db5d8418faa1cf36a0fc4493217e31578b6ee6c07e1710c121",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-sing-box.base64",
+      "nodes": 100,
+      "sha256": "a354fba204cab3e2ea58dbaa48ffcd8c5aa42aa329e2810d2ec1a0d26afcc34b",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-sing-box.singbox",
+      "nodes": 100,
+      "sha256": "340acd79e7ed52e06100162dfeedcaee4d3a7bebe49fafddfb1ffd73df3bb43a",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-sing-box.clash",
+      "nodes": 100,
+      "sha256": "75031a8c0b04f309a0c536912564eca0551d329bb884987864b93352648dd26f",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-mihomo.base64",
+      "nodes": 100,
+      "sha256": "a354fba204cab3e2ea58dbaa48ffcd8c5aa42aa329e2810d2ec1a0d26afcc34b",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-mihomo.singbox",
+      "nodes": 100,
+      "sha256": "340acd79e7ed52e06100162dfeedcaee4d3a7bebe49fafddfb1ffd73df3bb43a",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-mihomo.clash",
+      "nodes": 100,
+      "sha256": "cfce2b766c936e833896ac604a4882bcbf8054d0a1515cf5521a105a80eaf699",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-xray.json",
+      "nodes": 98,
+      "sha256": "c9cfb0bb799398a72833a143d93771adeba5ee468764a4cffd8e4debf15fb375",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot0.base64",
+      "nodes": 98,
+      "sha256": "898b4e3c3b6b79a70dba9637b67f22201a6a176514dcb75d610884a910eced4d",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot1.base64",
+      "nodes": 98,
+      "sha256": "00ab27df7dab4ee4902437f0b011997214b16939721045ddc1ee95751810b1e3",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot2.base64",
+      "nodes": 98,
+      "sha256": "a45dd0900a65c80ff2d3286d0edb7bd1876ab82942ec380655eae114804e5fd1",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot3.base64",
+      "nodes": 98,
+      "sha256": "9d32ed56d92840551b7d3b888243ec4bba36e604a7269ffbd6c0175074007f84",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot4.base64",
+      "nodes": 98,
+      "sha256": "f5eab552b8cf9adf156a3e8f380c56729deb32a8049e62957d3881b7dde9e3f8",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot5.base64",
+      "nodes": 98,
+      "sha256": "f8b970e931646fc27fa0359f824b832903f0c471a6efff221f1d29c66928fcd3",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot6.base64",
+      "nodes": 98,
+      "sha256": "2f81c8d84e8b51daf453e3c7c6ac65c43732d8ba78de3d2abcd9ff42cbc525ef",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot7.base64",
+      "nodes": 98,
+      "sha256": "12d3637b4c966ca48f26b70cdf1cff12a78e1d89ce21554bb48b95317de4ac25",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot8.base64",
+      "nodes": 98,
+      "sha256": "d0d5f486755a3174e96972431803caffafadb09c963fcd3d0f9126a840a6d612",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot9.base64",
+      "nodes": 98,
+      "sha256": "c4dd23702fab88a33cd96cc8fdc3f9c03f4bd77ef854550a178b2336b8b3a516",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot10.base64",
+      "nodes": 98,
+      "sha256": "3c9dd7433547b2dc8d9e51b20c6440c3a7a3ffdcd1bba1675b742a7613428a76",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot11.base64",
+      "nodes": 98,
+      "sha256": "70905125b6270aafb156fe3ed02aa396e3c824c1fc6eff8c7f7332b5028f49d6",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot12.base64",
+      "nodes": 98,
+      "sha256": "c2e564f77e8e18b9b81650d95913d245fa5a8b321beae089e3fe30dc93420f74",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot13.base64",
+      "nodes": 98,
+      "sha256": "31ab247355a6ebfd14864c35b73717640a7e5ff04415dc19fbd1daf6d69eea60",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot14.base64",
+      "nodes": 98,
+      "sha256": "95d446d018c802f11b9153f89e78a48f8ec6c578fb633b2dcc24d662df8272bf",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot15.base64",
+      "nodes": 98,
+      "sha256": "79d1a45fd8b67ac4fe4e89c96237c5d613828c495af22aa86038c93b772e2ade",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot16.base64",
+      "nodes": 98,
+      "sha256": "cde00cbb16fa1778cca30c82efb387f60ebc04f5938e7c3ec6f1f86175331ee1",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot17.base64",
+      "nodes": 98,
+      "sha256": "afca37007349438111a4a567a3e6158efeae49daaf1528179f9ac7f46cda6753",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot18.base64",
+      "nodes": 98,
+      "sha256": "5c9bc596ddc30390ca1bf59f3107ff6406a7cdf9c66875b4d8e87a031a0023df",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot19.base64",
+      "nodes": 98,
+      "sha256": "70e4faa80a1128145b95d2dd2bbc24fe92a9832eeab89fe76bbe8a9f08de7376",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot20.base64",
+      "nodes": 98,
+      "sha256": "2d1bf778498337e81387f7c292c7ea5cb62172c8ab3dcd1101afe2662121e80c",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot21.base64",
+      "nodes": 98,
+      "sha256": "86cf87a316f873ce5e47a399a5c72a551a0756e41ffc3d3125c9f4e9df8e7374",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot22.base64",
+      "nodes": 98,
+      "sha256": "ec6934479b915e761de7a923ea52e109b760556589d762a1ebcf0d2d1d0276be",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot23.base64",
+      "nodes": 98,
+      "sha256": "3c5025b05662bbb0821d16e7a085d412b9a7db2ca303e66932246cd7ed6789df",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot24.base64",
+      "nodes": 98,
+      "sha256": "d7c429a5e5b93d304deb59033a5c1951f0406ee2473114a8f5bdc11b6816155e",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot25.base64",
+      "nodes": 98,
+      "sha256": "1dd4165ac80a6acc27efd69d4226630f090f21311c7eb66bb83bd2566a5452b6",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot26.base64",
+      "nodes": 98,
+      "sha256": "434bab11a097600d25617f36f97ed3710691af0ce7024f716a4d76a5486a3bfc",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot27.base64",
+      "nodes": 98,
+      "sha256": "8be5764a4240bae7e859f2185115c34489b83c33c184525df8dfcb3ab33d2521",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot28.base64",
+      "nodes": 98,
+      "sha256": "a9fdcdd3fc9b83a55db6f942e0340dd2cd756fc8a1a88687d472398b1ba7f01b",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot29.base64",
+      "nodes": 98,
+      "sha256": "159eede8389d28320261a243a2e4675b89ad3e1f1c6181335612241cf9be1352",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot30.base64",
+      "nodes": 98,
+      "sha256": "8f690eab1a7e1969553ea4bf5a8d48a982e46a8595cde2a0afd9248567779663",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot31.base64",
+      "nodes": 98,
+      "sha256": "835bcbceacfa88bfcebd3c012ab9df9e12eab8a7533eed765db69b6b308c5f9e",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot32.base64",
+      "nodes": 98,
+      "sha256": "b600abd2e9422cc28c6ffe7f992b5408e2f5931cdcced9141f130940433659f2",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot33.base64",
+      "nodes": 98,
+      "sha256": "d42963bd0dcba3ce01a55c5fb0c40de459fad0bc69d5a91799e2503026e067fc",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot34.base64",
+      "nodes": 98,
+      "sha256": "2b8940e1c93e057de256378fb027086d95a3c572acf9724c5cb986f1f18b02d2",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot35.base64",
+      "nodes": 98,
+      "sha256": "9907f9631e3e8aaba33c313049002a0cdfd200e5ae88a2af9a3fea3007d1fcbc",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot36.base64",
+      "nodes": 98,
+      "sha256": "e1682cbbb5b04ed23f4a96173a1f27eb56ddb8f3deda1f5e42172f1ac1b5f749",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot37.base64",
+      "nodes": 98,
+      "sha256": "f8b1a2c518d4f4549fc7ff236e066aa5f386a9348304f08aa2b84e1135e3ed83",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot38.base64",
+      "nodes": 98,
+      "sha256": "ea578032dad568f292a6a00fd11c06aa14585bd98ced35044dbafb78a6d2c511",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot39.base64",
+      "nodes": 98,
+      "sha256": "24b89c96f905b3db133bdde17ff9c89eb8a6d3c772cbf5b2acfcfb3896659ea0",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot40.base64",
+      "nodes": 98,
+      "sha256": "982554434c8093e4cc047dc08b18e4a783dd3a643d0385c91a4d0761bf16f175",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-unique-rot41.base64",
+      "nodes": 98,
+      "sha256": "1319fb36d21b05e689b9cd583f39b5996bafb570fec27347452ff7dc74b39422",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-NL.base64",
+      "nodes": 42,
+      "sha256": "d05868546f5f39f9dea27cc7bdef4f2e308aa31d6cc426fac5be14bb25b8c8a0",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-NL.singbox",
+      "nodes": 42,
+      "sha256": "b95322339af7a04e7403d24d8baf1bba53c5905bc79dad6bf5d9917a8ae78920",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-US.base64",
+      "nodes": 18,
+      "sha256": "28c5add2f474b70a1500e85137a03c12440d52cf0d0e8002131f89a280c67669",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-US.singbox",
+      "nodes": 18,
+      "sha256": "85de424f97d6e8626ca71c7a6d615e54c0c6bd28bcd2f3e78eecb5ea15971704",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-IT.base64",
+      "nodes": 11,
+      "sha256": "91132075440b4c4caa86591d7b70b59df95c5bcc6cbf21c93c64324e9ed6a34d",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-IT.singbox",
+      "nodes": 11,
+      "sha256": "af542c4b218c935bf84954df1f987e4eb4e6dd8fad681d9f4dc41fa00a7b759d",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-DE.base64",
+      "nodes": 6,
+      "sha256": "70997780b700f97897d53d626be5501f73b06b8b9b91596bf9c2898a977e8143",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-DE.singbox",
+      "nodes": 6,
+      "sha256": "34ef6250fb2504141690a37a776043138ed03213a071d6739864a600e706dea1",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-JP.base64",
+      "nodes": 5,
+      "sha256": "4271b85a98c1eb653ea15d91dc76ba9cfaf6f678bc4d12e90e0610553f713342",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-JP.singbox",
+      "nodes": 5,
+      "sha256": "9f896e1130ec78af308aa449846bac0790a88ed0ebaa015c913e568c4e9f7220",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-CH.base64",
+      "nodes": 4,
+      "sha256": "6275f74aa32a1efe255494afbe2c8163bdba7ddcdada3a2fd1d8de138f466f1f",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-CH.singbox",
+      "nodes": 4,
+      "sha256": "99fd3eab1e0af8813ddd3fe07eaf8b8d8b523f740a03a450784477dda9e96ea0",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-GB.base64",
+      "nodes": 4,
+      "sha256": "665866f942206854f15d2365029efa66fb01404a93b0b84793b3e8a2afb6013f",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-GB.singbox",
+      "nodes": 4,
+      "sha256": "e3a6bd38c360498bd92af8e7f7c323308954bd1e8f9bd830fa7939b107cb16e1",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-FR.base64",
+      "nodes": 3,
+      "sha256": "9d0b0e549959213001d13a250f8819d063da53b14458ef4911079121fed03cc2",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-FR.singbox",
+      "nodes": 3,
+      "sha256": "c5d339c1133327f5b01c8723f2663c9a47874786204ad37b449c861b2c98b4bb",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-AT.base64",
+      "nodes": 2,
+      "sha256": "bfe59d20c61878c45826b4f2bf2f934c1bf649b1d84759a4a2ec41cee9c781d6",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-AT.singbox",
+      "nodes": 2,
+      "sha256": "921ac2f4af4da75c1737ca65ff2c8b5e3924d61260055c37e5cbd5df4df08586",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-ES.base64",
+      "nodes": 1,
+      "sha256": "52dbce2e7d580ff6022623cb32e09ce464ad343e87514027f775f250dbf4869a",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-ES.singbox",
+      "nodes": 1,
+      "sha256": "034d3ec4775e743e2b6e7db6d559c0997a39a7892a6e3dff05c2c01fefd6d912",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-FI.base64",
+      "nodes": 1,
+      "sha256": "a13e7c2f92ee9129f9fdd32c8a07a08609cc6e14ee568813c9d6919b440dfeb9",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-FI.singbox",
+      "nodes": 1,
+      "sha256": "5deb8fa033780fb2d28d89dcd986c9ab249ccba66d1c18091515de32f8b07cf8",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-SE.base64",
+      "nodes": 1,
+      "sha256": "f794805e7b841deb5fbf7d3cfb8e64a009e24cbc73876cd80871cb939a0faf92",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-SE.singbox",
+      "nodes": 1,
+      "sha256": "b2a884d47af141fc53ce8c1476644b9c9a817e0477d05d01ef13340392c13fef",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-SG.base64",
+      "nodes": 1,
+      "sha256": "e8942ec14683344dfb452cbd0724629cad8b845aa16a2dc310f080304b9023e7",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-SG.singbox",
+      "nodes": 1,
+      "sha256": "7ca58bc3d3f8868539cc3fda26fcd5b0d1c378764313c24a2d0732f6ab8f6e9d",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-ZA.base64",
+      "nodes": 1,
+      "sha256": "bb4466093989bc6e01ad353d25a781c34bdcd8e77e0da74eec07f8419904750a",
+      "tier": "verified"
+    },
+    {
+      "name": "verified-ZA.singbox",
+      "nodes": 1,
+      "sha256": "81474569096dfa422983f59982ded439904b06f0522a2552c642b0c55a69e943",
+      "tier": "verified"
+    }
+  ],
+  "sha256": "6a1495f774d5323b0db49a5c8ad25ae4ec9c346bd5bddb051f4c271a2a7a7ba2"
+}

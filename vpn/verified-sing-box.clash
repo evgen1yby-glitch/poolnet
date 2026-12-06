@@ -1,0 +1,451 @@
+# hub-verified-sing-box
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+external-controller: 127.0.0.1:9090
+
+dns:
+  enable: true
+  listen: 0.0.0.0:53
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 198.18.0.2
+
+proxies:
+  - {name: "🇦🇹 Австрия 1", server: "82.110.60.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇸🇪 Швеция 1", server: "48.103.230.79", port: 443, type: vless, uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5", udp: true, tls: true, servername: "f1a8d9g.se5.hopnode.icu", client-fingerprint: "firefox", reality-opts: {public-key: "69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg", short-id: "4a77484861415543"}, network: "grpc"}
+  - {name: "🇳🇱 Нидерланды 1", server: "82.38.31.35", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 2", server: "82.38.31.183", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 3", server: "82.38.31.47", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 4", server: "82.38.31.66", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 5", server: "82.38.31.48", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 6", server: "193.29.139.168", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "QCXDxuDlTTMD7jtgHUjIoj", udp: true}
+  - {name: "🇳🇱 Нидерланды 7", server: "109.201.152.181", port: 443, type: ss, cipher: "aes-128-cfb", password: "shadowsocks", udp: true}
+  - {name: "🇨🇭 Швейцария 1", server: "23.166.88.189", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 1", server: "193.108.116.98", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 8", server: "82.38.31.165", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 9", server: "82.38.31.61", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇮🇹 Италия 1", server: "57.131.38.163", port: 2053, type: vless, uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f", udp: true, tls: true, servername: "www.cloudflare.com", client-fingerprint: "chrome", reality-opts: {public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI", short-id: "26add55edd7d1e11"}}
+  - {name: "🇳🇱 Нидерланды 10", server: "82.38.31.46", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇫🇷 Франция 1", server: "23.162.152.245", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "ySGkGhr2sKHV", udp: true}
+  - {name: "🇳🇱 Нидерланды 11", server: "82.38.31.182", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 12", server: "82.38.31.181", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇫🇷 Франция 2", server: "79.137.99.183", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇯🇵 Япония 1", server: "8.216.4.158", port: 5555, type: ss, cipher: "aes-256-gcm", password: "123456", udp: true}
+  - {name: "🇫🇷 Франция 3", server: "23.162.152.22", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 2", server: "79.127.184.104", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 13", server: "82.38.31.213", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 14", server: "23.230.52.119", port: 42878, type: ss, cipher: "chacha20-ietf-poly1305", password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu", udp: true}
+  - {name: "🇺🇸 США 1", server: "216.106.178.169", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 2", server: "193.151.160.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 15", server: "193.29.139.235", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇸🇬 Сингапур 1", server: "support.zoom.us", port: 80, type: vless, uuid: "674a9b19-5c04-4041-a453-135d41eb8aae", udp: true, tls: false}
+  - {name: "🇳🇱 Нидерланды 16", server: "82.38.31.218", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇺🇸 США 3", server: "67.220.73.247", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "DGjtV63aPW3E", udp: true}
+  - {name: "🇺🇸 США 4", server: "107.151.182.197", port: 8080, type: ss, cipher: "rc4-md5", password: "14fFPrbezE3HDZzsMOr6", udp: true}
+  - {name: "🇮🇹 Италия 2", server: "202.50.253.45", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 3", server: "202.50.253.90", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 4", server: "202.50.253.99", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 17", server: "82.38.31.203", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 18", server: "82.38.31.204", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 19", server: "82.38.31.180", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇺🇸 США 5", server: "108.181.9.202", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "G5p6ww4o67HB", udp: true}
+  - {name: "🇯🇵 Япония 2", server: "192.238.162.41", port: 443, type: vless, uuid: "7858b795-6585-4b85-974b-2130209d16a8", udp: true, tls: true, servername: "www.hhgaa.cc", client-fingerprint: "firefox", flow: "xtls-rprx-vision", reality-opts: {public-key: "owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE", short-id: "c5967a84c78d02d3"}}
+  - {name: "🇳🇱 Нидерланды 20", server: "82.38.31.156", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇺🇸 США 6", server: "38.121.43.231", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 5", server: "202.50.253.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 2", server: "8.211.56.98", port: 443, type: ss, cipher: "2022-blake3-chacha20-poly1305", password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", udp: true}
+  - {name: "🇩🇪 Германия 3", server: "8.211.50.195", port: 443, type: ss, cipher: "2022-blake3-chacha20-poly1305", password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", udp: true}
+  - {name: "🇳🇱 Нидерланды 21", server: "82.38.31.216", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇺🇸 США 7", server: "185.230.230.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 22", server: "178.83.185.156", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇳🇱 Нидерланды 23", server: "82.38.31.217", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 24", server: "82.38.31.179", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 25", server: "82.38.31.162", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇺🇸 США 8", server: "193.151.163.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 6", server: "202.50.253.36", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 9", server: "198.46.171.187", port: 23331, type: ss, cipher: "chacha20-ietf-poly1305", password: "A6034C4106C14A54EBB79A3F9B843297", udp: true}
+  - {name: "🇳🇱 Нидерланды 26", server: "82.38.31.200", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇦🇹 Австрия 2", server: "152.53.1.57", port: 8388, type: ss, cipher: "chacha20-ietf-poly1305", password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx", udp: true}
+  - {name: "🇳🇱 Нидерланды 27", server: "82.38.31.206", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 28", server: "82.38.31.205", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇬🇧 Великобритания 1", server: "66.163.117.245", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "n87cM0Lv7Y3T", udp: true}
+  - {name: "🇺🇸 США 10", server: "185.95.231.156", port: 443, type: vless, uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea", udp: true, tls: true, servername: "www.apple.com", client-fingerprint: "random", flow: "xtls-rprx-vision", reality-opts: {public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To", short-id: "a3a578ab"}}
+  - {name: "🇬🇧 Великобритания 2", server: "198.244.202.215", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 4", server: "47.245.174.67", port: 443, type: ss, cipher: "2022-blake3-chacha20-poly1305", password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", udp: true}
+  - {name: "🇨🇭 Швейцария 3", server: "186.190.215.251", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇪🇸 Испания 1", server: "212.227.235.66", port: 2053, type: vless, uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a", udp: true, tls: true, servername: "www.apple.com", client-fingerprint: "edge", reality-opts: {public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU", short-id: "385366c80310403d"}}
+  - {name: "🇳🇱 Нидерланды 29", server: "82.38.31.201", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇿🇦 ЮАР 1", server: "102.133.165.160", port: 16233, type: ss, cipher: "chacha20-ietf-poly1305", password: "Xsy8Ox4yOV3xLlpxtjzs3X", udp: true}
+  - {name: "🇺🇸 США 11", server: "23.150.152.38", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 3", server: "38.114.120.221", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 30", server: "82.38.31.214", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇺🇸 США 12", server: "38.128.66.32", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 31", server: "82.38.31.49", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇮🇹 Италия 7", server: "202.50.253.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 32", server: "82.38.31.178", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇨🇭 Швейцария 4", server: "79.127.184.75", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 33", server: "82.38.31.195", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇬🇧 Великобритания 4", server: "198.244.201.129", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 34", server: "82.38.31.184", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 35", server: "82.38.31.194", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 36", server: "82.38.31.157", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "oZIoA69Q8yhcQV8ka3Pa3A", udp: true}
+  - {name: "🇮🇹 Италия 8", server: "202.50.253.63", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇯🇵 Япония 3", server: "47.91.15.175", port: 5555, type: ss, cipher: "aes-256-gcm", password: "123456", udp: true}
+  - {name: "🇳🇱 Нидерланды 37", server: "82.38.31.220", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇯🇵 Япония 4", server: "8.216.17.52", port: 5555, type: ss, cipher: "aes-256-gcm", password: "123456", udp: true}
+  - {name: "🇯🇵 Япония 5", server: "8.209.198.176", port: 5555, type: ss, cipher: "aes-256-gcm", password: "123456", udp: true}
+  - {name: "🇮🇹 Италия 9", server: "202.50.253.72", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 13", server: "200.102.179.179", port: 8388, type: ss, cipher: "aes-256-gcm", password: "itzvpn@321", udp: true}
+  - {name: "🇳🇱 Нидерланды 38", server: "82.38.31.215", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 39", server: "82.38.31.212", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇺🇸 США 14", server: "38.22.17.214", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 40", server: "193.29.139.147", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇳🇱 Нидерланды 41", server: "82.38.31.176", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇫🇮 Финляндия 1", server: "213.176.92.148", port: 40647, type: ss, cipher: "aes-256-gcm", password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=", udp: true}
+  - {name: "🇺🇸 США 15", server: "108.181.133.138", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "H12pAAJYL", udp: true}
+  - {name: "🇺🇸 США 16", server: "198.98.53.130", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "eDfN7SODQceIOmIAbtJJtK", udp: true}
+  - {name: "🇩🇪 Германия 5", server: "136.176.66.193", port: 443, type: ss, cipher: "chacha20-ietf-poly1305", password: "SWBJ2eOCrLJkAAA", udp: true}
+  - {name: "🇮🇹 Италия 10", server: "202.50.253.81", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 42", server: "82.38.31.202", port: 8080, type: ss, cipher: "chacha20-ietf-poly1305", password: "k1dBOmOB4oqi7Ump37a1bQ", udp: true}
+  - {name: "🇮🇹 Италия 11", server: "202.50.253.54", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 6", server: "47.245.173.25", port: 443, type: ss, cipher: "2022-blake3-chacha20-poly1305", password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", udp: true}
+  - {name: "🇺🇸 США 17", server: "38.64.138.135", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 18", server: "8.6.112.0", port: 443, type: vless, uuid: "2e52995e-daf9-55cf-8040-117616f60ef5", udp: true, tls: true, servername: "pl1.v2less.site", network: "ws", ws-opts: {path: "/vless", headers: {Host: "pl1.v2less.site"}}}
+
+proxy-groups:
+  - name: 🇳🇱 Нидерланды
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇳🇱 Нидерланды 1
+      - 🇳🇱 Нидерланды 2
+      - 🇳🇱 Нидерланды 3
+      - 🇳🇱 Нидерланды 4
+      - 🇳🇱 Нидерланды 5
+      - 🇳🇱 Нидерланды 6
+      - 🇳🇱 Нидерланды 7
+      - 🇳🇱 Нидерланды 8
+      - 🇳🇱 Нидерланды 9
+      - 🇳🇱 Нидерланды 10
+      - 🇳🇱 Нидерланды 11
+      - 🇳🇱 Нидерланды 12
+      - 🇳🇱 Нидерланды 13
+      - 🇳🇱 Нидерланды 14
+      - 🇳🇱 Нидерланды 15
+      - 🇳🇱 Нидерланды 16
+      - 🇳🇱 Нидерланды 17
+      - 🇳🇱 Нидерланды 18
+      - 🇳🇱 Нидерланды 19
+      - 🇳🇱 Нидерланды 20
+      - 🇳🇱 Нидерланды 21
+      - 🇳🇱 Нидерланды 22
+      - 🇳🇱 Нидерланды 23
+      - 🇳🇱 Нидерланды 24
+      - 🇳🇱 Нидерланды 25
+      - 🇳🇱 Нидерланды 26
+      - 🇳🇱 Нидерланды 27
+      - 🇳🇱 Нидерланды 28
+      - 🇳🇱 Нидерланды 29
+      - 🇳🇱 Нидерланды 30
+      - 🇳🇱 Нидерланды 31
+      - 🇳🇱 Нидерланды 32
+      - 🇳🇱 Нидерланды 33
+      - 🇳🇱 Нидерланды 34
+      - 🇳🇱 Нидерланды 35
+      - 🇳🇱 Нидерланды 36
+      - 🇳🇱 Нидерланды 37
+      - 🇳🇱 Нидерланды 38
+      - 🇳🇱 Нидерланды 39
+      - 🇳🇱 Нидерланды 40
+      - 🇳🇱 Нидерланды 41
+      - 🇳🇱 Нидерланды 42
+  - name: 🇺🇸 США
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇺🇸 США 1
+      - 🇺🇸 США 2
+      - 🇺🇸 США 3
+      - 🇺🇸 США 4
+      - 🇺🇸 США 5
+      - 🇺🇸 США 6
+      - 🇺🇸 США 7
+      - 🇺🇸 США 8
+      - 🇺🇸 США 9
+      - 🇺🇸 США 10
+      - 🇺🇸 США 11
+      - 🇺🇸 США 12
+      - 🇺🇸 США 13
+      - 🇺🇸 США 14
+      - 🇺🇸 США 15
+      - 🇺🇸 США 16
+      - 🇺🇸 США 17
+      - 🇺🇸 США 18
+  - name: 🇮🇹 Италия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇮🇹 Италия 1
+      - 🇮🇹 Италия 2
+      - 🇮🇹 Италия 3
+      - 🇮🇹 Италия 4
+      - 🇮🇹 Италия 5
+      - 🇮🇹 Италия 6
+      - 🇮🇹 Италия 7
+      - 🇮🇹 Италия 8
+      - 🇮🇹 Италия 9
+      - 🇮🇹 Италия 10
+      - 🇮🇹 Италия 11
+  - name: 🇩🇪 Германия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇩🇪 Германия 1
+      - 🇩🇪 Германия 2
+      - 🇩🇪 Германия 3
+      - 🇩🇪 Германия 4
+      - 🇩🇪 Германия 5
+      - 🇩🇪 Германия 6
+  - name: 🇯🇵 Япония
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇯🇵 Япония 1
+      - 🇯🇵 Япония 2
+      - 🇯🇵 Япония 3
+      - 🇯🇵 Япония 4
+      - 🇯🇵 Япония 5
+  - name: 🇨🇭 Швейцария
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇨🇭 Швейцария 1
+      - 🇨🇭 Швейцария 2
+      - 🇨🇭 Швейцария 3
+      - 🇨🇭 Швейцария 4
+  - name: 🇬🇧 Великобритания
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇬🇧 Великобритания 1
+      - 🇬🇧 Великобритания 2
+      - 🇬🇧 Великобритания 3
+      - 🇬🇧 Великобритания 4
+  - name: 🇫🇷 Франция
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇫🇷 Франция 1
+      - 🇫🇷 Франция 2
+      - 🇫🇷 Франция 3
+  - name: 🇦🇹 Австрия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇦🇹 Австрия 1
+      - 🇦🇹 Австрия 2
+  - name: 🇪🇸 Испания
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇪🇸 Испания 1
+  - name: 🇫🇮 Финляндия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇫🇮 Финляндия 1
+  - name: 🇸🇪 Швеция
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇸🇪 Швеция 1
+  - name: 🇸🇬 Сингапур
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇸🇬 Сингапур 1
+  - name: 🇿🇦 ЮАР
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇿🇦 ЮАР 1
+  - name: auto
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇦🇹 Австрия 1
+      - 🇸🇪 Швеция 1
+      - 🇳🇱 Нидерланды 1
+      - 🇳🇱 Нидерланды 2
+      - 🇳🇱 Нидерланды 3
+      - 🇳🇱 Нидерланды 4
+      - 🇳🇱 Нидерланды 5
+      - 🇳🇱 Нидерланды 6
+      - 🇳🇱 Нидерланды 7
+      - 🇨🇭 Швейцария 1
+      - 🇩🇪 Германия 1
+      - 🇳🇱 Нидерланды 8
+      - 🇳🇱 Нидерланды 9
+      - 🇮🇹 Италия 1
+      - 🇳🇱 Нидерланды 10
+      - 🇫🇷 Франция 1
+      - 🇳🇱 Нидерланды 11
+      - 🇳🇱 Нидерланды 12
+      - 🇫🇷 Франция 2
+      - 🇯🇵 Япония 1
+      - 🇫🇷 Франция 3
+      - 🇨🇭 Швейцария 2
+      - 🇳🇱 Нидерланды 13
+      - 🇳🇱 Нидерланды 14
+      - 🇺🇸 США 1
+      - 🇺🇸 США 2
+      - 🇳🇱 Нидерланды 15
+      - 🇸🇬 Сингапур 1
+      - 🇳🇱 Нидерланды 16
+      - 🇺🇸 США 3
+      - 🇺🇸 США 4
+      - 🇮🇹 Италия 2
+      - 🇮🇹 Италия 3
+      - 🇮🇹 Италия 4
+      - 🇳🇱 Нидерланды 17
+      - 🇳🇱 Нидерланды 18
+      - 🇳🇱 Нидерланды 19
+      - 🇺🇸 США 5
+      - 🇯🇵 Япония 2
+      - 🇳🇱 Нидерланды 20
+      - 🇺🇸 США 6
+      - 🇮🇹 Италия 5
+      - 🇩🇪 Германия 2
+      - 🇩🇪 Германия 3
+      - 🇳🇱 Нидерланды 21
+      - 🇺🇸 США 7
+      - 🇳🇱 Нидерланды 22
+      - 🇳🇱 Нидерланды 23
+      - 🇳🇱 Нидерланды 24
+      - 🇳🇱 Нидерланды 25
+      - 🇺🇸 США 8
+      - 🇮🇹 Италия 6
+      - 🇺🇸 США 9
+      - 🇳🇱 Нидерланды 26
+      - 🇦🇹 Австрия 2
+      - 🇳🇱 Нидерланды 27
+      - 🇳🇱 Нидерланды 28
+      - 🇬🇧 Великобритания 1
+      - 🇺🇸 США 10
+      - 🇬🇧 Великобритания 2
+      - 🇩🇪 Германия 4
+      - 🇨🇭 Швейцария 3
+      - 🇪🇸 Испания 1
+      - 🇳🇱 Нидерланды 29
+      - 🇿🇦 ЮАР 1
+      - 🇺🇸 США 11
+      - 🇬🇧 Великобритания 3
+      - 🇳🇱 Нидерланды 30
+      - 🇺🇸 США 12
+      - 🇳🇱 Нидерланды 31
+      - 🇮🇹 Италия 7
+      - 🇳🇱 Нидерланды 32
+      - 🇨🇭 Швейцария 4
+      - 🇳🇱 Нидерланды 33
+      - 🇬🇧 Великобритания 4
+      - 🇳🇱 Нидерланды 34
+      - 🇳🇱 Нидерланды 35
+      - 🇳🇱 Нидерланды 36
+      - 🇮🇹 Италия 8
+      - 🇯🇵 Япония 3
+      - 🇳🇱 Нидерланды 37
+      - 🇯🇵 Япония 4
+      - 🇯🇵 Япония 5
+      - 🇮🇹 Италия 9
+      - 🇺🇸 США 13
+      - 🇳🇱 Нидерланды 38
+      - 🇳🇱 Нидерланды 39
+      - 🇺🇸 США 14
+      - 🇳🇱 Нидерланды 40
+      - 🇳🇱 Нидерланды 41
+      - 🇫🇮 Финляндия 1
+      - 🇺🇸 США 15
+      - 🇺🇸 США 16
+      - 🇩🇪 Германия 5
+      - 🇮🇹 Италия 10
+      - 🇳🇱 Нидерланды 42
+      - 🇮🇹 Италия 11
+      - 🇩🇪 Германия 6
+      - 🇺🇸 США 17
+      - 🇺🇸 США 18
+  - name: proxy
+    type: select
+    proxies:
+      - 🇳🇱 Нидерланды
+      - 🇺🇸 США
+      - 🇮🇹 Италия
+      - 🇩🇪 Германия
+      - 🇯🇵 Япония
+      - 🇨🇭 Швейцария
+      - 🇬🇧 Великобритания
+      - 🇫🇷 Франция
+      - 🇦🇹 Австрия
+      - 🇪🇸 Испания
+      - 🇫🇮 Финляндия
+      - 🇸🇪 Швеция
+      - 🇸🇬 Сингапур
+      - 🇿🇦 ЮАР
+      - auto
+      - DIRECT
+      - REJECT
+
+rules:
+  - GEOSITE,category-ads-all,REJECT
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT
+  - GEOSITE,geolocation-!cn,proxy
+  - MATCH,proxy
