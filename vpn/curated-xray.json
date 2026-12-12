@@ -1,0 +1,99 @@
+[
+  {
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http"
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "IT-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "57.131.38.163",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "06184d34-c8c0-403b-9df7-f5cbd865650f",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "chrome",
+            "publicKey": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
+            "shortId": "26add55edd7d1e11"
+          }
+        }
+      }
+    ],
+    "observatory": {
+      "subjectSelector": [
+        "IT-"
+      ],
+      "probeUrl": "http://www.gstatic.com/generate_204",
+      "probeInterval": "30s",
+      "enableConcurrency": true
+    },
+    "routing": {
+      "domainStrategy": "AsIs",
+      "balancers": [
+        {
+          "tag": "IT",
+          "selector": [
+            "IT-"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "IT"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "direct"
+        }
+      ]
+    },
+    "remarks": "🇮🇹 Италия 1",
+    "meta": {
+      "serverDescription": "1 nodes in Италия"
+    }
+  }
+]

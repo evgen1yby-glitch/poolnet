@@ -1,0 +1,19 @@
+{
+  "generatedAt": 1797073760944,
+  "generatedIso": "2026-12-12T11:09:20.944Z",
+  "runId": null,
+  "pipeline": "fetch->validate(matrix)->merge->publish",
+  "store": "fs",
+  "counts": {
+    "poolSize": 2439,
+    "freshPool": 2439,
+    "afterSubnetCap": 2439,
+    "published": 2002,
+    "pendingNextRun": 723,
+    "storeRecords": 2439
+  },
+  "byProtocol": {
+    "http": 1623,
+    "socks5": 379
+  }
+}

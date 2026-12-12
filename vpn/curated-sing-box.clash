@@ -1,0 +1,50 @@
+# hub-curated-sing-box
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+external-controller: 127.0.0.1:9090
+
+dns:
+  enable: true
+  listen: 0.0.0.0:53
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 198.18.0.2
+
+proxies:
+  - {name: "🇮🇹 Италия 1", server: "57.131.38.163", port: 2053, type: vless, uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f", udp: true, tls: true, servername: "www.cloudflare.com", client-fingerprint: "chrome", reality-opts: {public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI", short-id: "26add55edd7d1e11"}}
+
+proxy-groups:
+  - name: 🇮🇹 Италия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇮🇹 Италия 1
+  - name: auto
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇮🇹 Италия 1
+  - name: proxy
+    type: select
+    proxies:
+      - 🇮🇹 Италия
+      - auto
+      - DIRECT
+      - REJECT
+
+rules:
+  - GEOSITE,category-ads-all,REJECT
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT
+  - GEOSITE,geolocation-!cn,proxy
+  - MATCH,proxy
