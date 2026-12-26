@@ -1,0 +1,443 @@
+# hub-verified-mihomo
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+external-controller: 127.0.0.1:9090
+
+dns:
+  enable: true
+  listen: 0.0.0.0:53
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 198.18.0.2
+
+proxies:
+  - {name: "🇩🇪 Германия 1", server: "151.242.31.126", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 2", server: "151.242.31.117", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 1", server: "149.50.214.2", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 3", server: "151.242.31.108", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 1", server: "202.50.253.90", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 2", server: "149.50.214.5", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 2", server: "202.50.253.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 3", server: "202.50.253.27", port: 2999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 4", server: "202.50.253.45", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 5", server: "202.50.253.63", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 6", server: "202.50.253.72", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 7", server: "202.50.253.81", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 8", server: "202.50.253.54", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇷 Франция 1", server: "79.137.99.183", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 9", server: "202.50.253.45", port: 2999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 10", server: "202.50.253.54", port: 2999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 4", server: "151.242.31.162", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 11", server: "202.50.253.20", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 12", server: "202.50.253.47", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 3", server: "82.153.233.54", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 1", server: "149.7.16.122", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 5", server: "151.242.31.144", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 4", server: "82.153.233.72", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 5", server: "79.127.184.82", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 6", server: "149.50.214.4", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 13", server: "202.50.253.38", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 7", server: "79.127.184.90", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 8", server: "79.127.184.118", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 9", server: "134.195.199.25", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 10", server: "82.153.233.81", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 2", server: "149.7.16.30", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 11", server: "79.127.184.76", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 1", server: "38.107.226.140", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 12", server: "79.127.184.110", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 13", server: "79.127.184.75", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 6", server: "151.242.31.135", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 3", server: "149.7.16.66", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 14", server: "79.127.184.117", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 7", server: "151.242.31.153", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇲🇽 Мексика 1", server: "151.242.20.36", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇲🇽 Мексика 2", server: "151.242.20.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇸🇪 Швеция 1", server: "138.199.55.226", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 2", server: "38.107.226.39", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇲🇽 Мексика 3", server: "151.242.20.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇮 Финляндия 1", server: "107.149.35.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 3", server: "167.88.63.15", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 15", server: "79.127.184.112", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇮🇹 Италия 14", server: "202.50.253.36", port: 2999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 4", server: "15.204.108.134", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 16", server: "134.195.199.19", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 5", server: "15.204.106.165", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 6", server: "40.160.86.43", port: 8388, type: ss, cipher: "aes-256-gcm", password: "itzvpn@321", udp: true}
+  - {name: "🇮🇹 Италия 15", server: "57.131.27.21", port: 8388, type: ss, cipher: "aes-256-gcm", password: "itzvpn@321", udp: true}
+  - {name: "🇲🇽 Мексика 4", server: "151.242.20.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 7", server: "15.204.108.116", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 4", server: "149.7.16.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 8", server: "23.108.41.71", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 9", server: "45.43.192.63", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 10", server: "45.43.192.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 11", server: "15.204.107.31", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 1", server: "217.217.212.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 12", server: "38.22.17.129", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 13", server: "69.33.238.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 2", server: "217.217.212.36", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇸🇬 Сингапур 1", server: "149.88.107.74", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 14", server: "38.107.226.194", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 15", server: "15.204.106.185", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 8", server: "212.60.154.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 16", server: "149.40.57.134", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇷 Франция 2", server: "167.17.64.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 17", server: "38.64.138.103", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 18", server: "15.204.106.176", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 17", server: "79.127.184.116", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 19", server: "207.210.125.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 20", server: "38.121.43.231", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 21", server: "23.108.41.68", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 22", server: "149.40.57.138", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇩🇪 Германия 9", server: "217.216.242.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇷 Франция 3", server: "38.109.228.110", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 23", server: "149.40.57.133", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇿 Новая Зеландия 1", server: "151.241.36.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 24", server: "38.121.43.38", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 25", server: "15.204.109.149", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 26", server: "45.43.192.36", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇯🇵 Япония 1", server: "136.176.200.9", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇷 Франция 4", server: "167.17.64.22", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 27", server: "216.122.186.63", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇫🇷 Франция 5", server: "167.17.64.175", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 3", server: "217.217.212.54", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 28", server: "216.106.178.169", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 29", server: "167.88.62.69", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 30", server: "15.204.106.100", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇸🇪 Швеция 2", server: "138.199.55.243", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇨🇭 Швейцария 18", server: "79.127.184.89", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇬🇧 Великобритания 5", server: "38.114.120.191", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 31", server: "207.210.125.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 32", server: "167.88.62.68", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇳🇱 Нидерланды 4", server: "217.217.212.27", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇯🇵 Япония 2", server: "136.176.200.18", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+  - {name: "🇺🇸 США 33", server: "149.40.57.135", port: 19999, type: ss, cipher: "aes-256-gcm", password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+
+proxy-groups:
+  - name: 🇺🇸 США
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇺🇸 США 1
+      - 🇺🇸 США 2
+      - 🇺🇸 США 3
+      - 🇺🇸 США 4
+      - 🇺🇸 США 5
+      - 🇺🇸 США 6
+      - 🇺🇸 США 7
+      - 🇺🇸 США 8
+      - 🇺🇸 США 9
+      - 🇺🇸 США 10
+      - 🇺🇸 США 11
+      - 🇺🇸 США 12
+      - 🇺🇸 США 13
+      - 🇺🇸 США 14
+      - 🇺🇸 США 15
+      - 🇺🇸 США 16
+      - 🇺🇸 США 17
+      - 🇺🇸 США 18
+      - 🇺🇸 США 19
+      - 🇺🇸 США 20
+      - 🇺🇸 США 21
+      - 🇺🇸 США 22
+      - 🇺🇸 США 23
+      - 🇺🇸 США 24
+      - 🇺🇸 США 25
+      - 🇺🇸 США 26
+      - 🇺🇸 США 27
+      - 🇺🇸 США 28
+      - 🇺🇸 США 29
+      - 🇺🇸 США 30
+      - 🇺🇸 США 31
+      - 🇺🇸 США 32
+      - 🇺🇸 США 33
+  - name: 🇨🇭 Швейцария
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇨🇭 Швейцария 1
+      - 🇨🇭 Швейцария 2
+      - 🇨🇭 Швейцария 3
+      - 🇨🇭 Швейцария 4
+      - 🇨🇭 Швейцария 5
+      - 🇨🇭 Швейцария 6
+      - 🇨🇭 Швейцария 7
+      - 🇨🇭 Швейцария 8
+      - 🇨🇭 Швейцария 9
+      - 🇨🇭 Швейцария 10
+      - 🇨🇭 Швейцария 11
+      - 🇨🇭 Швейцария 12
+      - 🇨🇭 Швейцария 13
+      - 🇨🇭 Швейцария 14
+      - 🇨🇭 Швейцария 15
+      - 🇨🇭 Швейцария 16
+      - 🇨🇭 Швейцария 17
+      - 🇨🇭 Швейцария 18
+  - name: 🇮🇹 Италия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇮🇹 Италия 1
+      - 🇮🇹 Италия 2
+      - 🇮🇹 Италия 3
+      - 🇮🇹 Италия 4
+      - 🇮🇹 Италия 5
+      - 🇮🇹 Италия 6
+      - 🇮🇹 Италия 7
+      - 🇮🇹 Италия 8
+      - 🇮🇹 Италия 9
+      - 🇮🇹 Италия 10
+      - 🇮🇹 Италия 11
+      - 🇮🇹 Италия 12
+      - 🇮🇹 Италия 13
+      - 🇮🇹 Италия 14
+      - 🇮🇹 Италия 15
+  - name: 🇩🇪 Германия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇩🇪 Германия 1
+      - 🇩🇪 Германия 2
+      - 🇩🇪 Германия 3
+      - 🇩🇪 Германия 4
+      - 🇩🇪 Германия 5
+      - 🇩🇪 Германия 6
+      - 🇩🇪 Германия 7
+      - 🇩🇪 Германия 8
+      - 🇩🇪 Германия 9
+  - name: 🇫🇷 Франция
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇫🇷 Франция 1
+      - 🇫🇷 Франция 2
+      - 🇫🇷 Франция 3
+      - 🇫🇷 Франция 4
+      - 🇫🇷 Франция 5
+  - name: 🇬🇧 Великобритания
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇬🇧 Великобритания 1
+      - 🇬🇧 Великобритания 2
+      - 🇬🇧 Великобритания 3
+      - 🇬🇧 Великобритания 4
+      - 🇬🇧 Великобритания 5
+  - name: 🇲🇽 Мексика
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇲🇽 Мексика 1
+      - 🇲🇽 Мексика 2
+      - 🇲🇽 Мексика 3
+      - 🇲🇽 Мексика 4
+  - name: 🇳🇱 Нидерланды
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇳🇱 Нидерланды 1
+      - 🇳🇱 Нидерланды 2
+      - 🇳🇱 Нидерланды 3
+      - 🇳🇱 Нидерланды 4
+  - name: 🇯🇵 Япония
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇯🇵 Япония 1
+      - 🇯🇵 Япония 2
+  - name: 🇸🇪 Швеция
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇸🇪 Швеция 1
+      - 🇸🇪 Швеция 2
+  - name: 🇫🇮 Финляндия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇫🇮 Финляндия 1
+  - name: 🇳🇿 Новая Зеландия
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇳🇿 Новая Зеландия 1
+  - name: 🇸🇬 Сингапур
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇸🇬 Сингапур 1
+  - name: auto
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 600
+    tolerance: 150
+    lazy: false
+    proxies:
+      - 🇩🇪 Германия 1
+      - 🇩🇪 Германия 2
+      - 🇨🇭 Швейцария 1
+      - 🇩🇪 Германия 3
+      - 🇮🇹 Италия 1
+      - 🇨🇭 Швейцария 2
+      - 🇮🇹 Италия 2
+      - 🇮🇹 Италия 3
+      - 🇮🇹 Италия 4
+      - 🇮🇹 Италия 5
+      - 🇮🇹 Италия 6
+      - 🇮🇹 Италия 7
+      - 🇮🇹 Италия 8
+      - 🇫🇷 Франция 1
+      - 🇮🇹 Италия 9
+      - 🇮🇹 Италия 10
+      - 🇩🇪 Германия 4
+      - 🇮🇹 Италия 11
+      - 🇮🇹 Италия 12
+      - 🇨🇭 Швейцария 3
+      - 🇬🇧 Великобритания 1
+      - 🇩🇪 Германия 5
+      - 🇨🇭 Швейцария 4
+      - 🇨🇭 Швейцария 5
+      - 🇨🇭 Швейцария 6
+      - 🇮🇹 Италия 13
+      - 🇨🇭 Швейцария 7
+      - 🇨🇭 Швейцария 8
+      - 🇨🇭 Швейцария 9
+      - 🇨🇭 Швейцария 10
+      - 🇬🇧 Великобритания 2
+      - 🇨🇭 Швейцария 11
+      - 🇺🇸 США 1
+      - 🇨🇭 Швейцария 12
+      - 🇨🇭 Швейцария 13
+      - 🇩🇪 Германия 6
+      - 🇬🇧 Великобритания 3
+      - 🇨🇭 Швейцария 14
+      - 🇩🇪 Германия 7
+      - 🇲🇽 Мексика 1
+      - 🇲🇽 Мексика 2
+      - 🇸🇪 Швеция 1
+      - 🇺🇸 США 2
+      - 🇲🇽 Мексика 3
+      - 🇫🇮 Финляндия 1
+      - 🇺🇸 США 3
+      - 🇨🇭 Швейцария 15
+      - 🇮🇹 Италия 14
+      - 🇺🇸 США 4
+      - 🇨🇭 Швейцария 16
+      - 🇺🇸 США 5
+      - 🇺🇸 США 6
+      - 🇮🇹 Италия 15
+      - 🇲🇽 Мексика 4
+      - 🇺🇸 США 7
+      - 🇬🇧 Великобритания 4
+      - 🇺🇸 США 8
+      - 🇺🇸 США 9
+      - 🇺🇸 США 10
+      - 🇺🇸 США 11
+      - 🇳🇱 Нидерланды 1
+      - 🇺🇸 США 12
+      - 🇺🇸 США 13
+      - 🇳🇱 Нидерланды 2
+      - 🇸🇬 Сингапур 1
+      - 🇺🇸 США 14
+      - 🇺🇸 США 15
+      - 🇩🇪 Германия 8
+      - 🇺🇸 США 16
+      - 🇫🇷 Франция 2
+      - 🇺🇸 США 17
+      - 🇺🇸 США 18
+      - 🇨🇭 Швейцария 17
+      - 🇺🇸 США 19
+      - 🇺🇸 США 20
+      - 🇺🇸 США 21
+      - 🇺🇸 США 22
+      - 🇩🇪 Германия 9
+      - 🇫🇷 Франция 3
+      - 🇺🇸 США 23
+      - 🇳🇿 Новая Зеландия 1
+      - 🇺🇸 США 24
+      - 🇺🇸 США 25
+      - 🇺🇸 США 26
+      - 🇯🇵 Япония 1
+      - 🇫🇷 Франция 4
+      - 🇺🇸 США 27
+      - 🇫🇷 Франция 5
+      - 🇳🇱 Нидерланды 3
+      - 🇺🇸 США 28
+      - 🇺🇸 США 29
+      - 🇺🇸 США 30
+      - 🇸🇪 Швеция 2
+      - 🇨🇭 Швейцария 18
+      - 🇬🇧 Великобритания 5
+      - 🇺🇸 США 31
+      - 🇺🇸 США 32
+      - 🇳🇱 Нидерланды 4
+      - 🇯🇵 Япония 2
+      - 🇺🇸 США 33
+  - name: proxy
+    type: select
+    proxies:
+      - 🇺🇸 США
+      - 🇨🇭 Швейцария
+      - 🇮🇹 Италия
+      - 🇩🇪 Германия
+      - 🇫🇷 Франция
+      - 🇬🇧 Великобритания
+      - 🇲🇽 Мексика
+      - 🇳🇱 Нидерланды
+      - 🇯🇵 Япония
+      - 🇸🇪 Швеция
+      - 🇫🇮 Финляндия
+      - 🇳🇿 Новая Зеландия
+      - 🇸🇬 Сингапур
+      - auto
+      - DIRECT
+      - REJECT
+
+rules:
+  - GEOSITE,category-ads-all,REJECT
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT
+  - GEOSITE,geolocation-!cn,proxy
+  - MATCH,proxy

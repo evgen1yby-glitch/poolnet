@@ -1,0 +1,385 @@
+{
+  "generatedAt": 1798313980943,
+  "generatedIso": "2026-12-26T19:39:40.943Z",
+  "total": 2190,
+  "byProtocol": {
+    "socks5": 595,
+    "http": 1595
+  },
+  "medianLatencyMs": 2347,
+  "p95LatencyMs": 7417,
+  "countries": [
+    {
+      "country": "US",
+      "count": 345
+    },
+    {
+      "country": "ID",
+      "count": 292
+    },
+    {
+      "country": "IN",
+      "count": 113
+    },
+    {
+      "country": "MX",
+      "count": 106
+    },
+    {
+      "country": "AU",
+      "count": 101
+    },
+    {
+      "country": "CA",
+      "count": 93
+    },
+    {
+      "country": "ES",
+      "count": 73
+    },
+    {
+      "country": "JP",
+      "count": 64
+    },
+    {
+      "country": "NL",
+      "count": 60
+    },
+    {
+      "country": "SG",
+      "count": 56
+    },
+    {
+      "country": "DE",
+      "count": 51
+    },
+    {
+      "country": "BR",
+      "count": 51
+    },
+    {
+      "country": "IL",
+      "count": 49
+    },
+    {
+      "country": "KR",
+      "count": 48
+    },
+    {
+      "country": "HK",
+      "count": 46
+    },
+    {
+      "country": "PH",
+      "count": 44
+    },
+    {
+      "country": "ZA",
+      "count": 42
+    },
+    {
+      "country": "GB",
+      "count": 40
+    },
+    {
+      "country": "CO",
+      "count": 33
+    },
+    {
+      "country": "BD",
+      "count": 33
+    },
+    {
+      "country": "UA",
+      "count": 26
+    },
+    {
+      "country": "TR",
+      "count": 26
+    },
+    {
+      "country": "TH",
+      "count": 26
+    },
+    {
+      "country": "IE",
+      "count": 25
+    },
+    {
+      "country": "RU",
+      "count": 22
+    },
+    {
+      "country": "MY",
+      "count": 22
+    },
+    {
+      "country": "PK",
+      "count": 21
+    },
+    {
+      "country": "VN",
+      "count": 19
+    },
+    {
+      "country": "KE",
+      "count": 17
+    },
+    {
+      "country": "EC",
+      "count": 17
+    },
+    {
+      "country": "CH",
+      "count": 16
+    },
+    {
+      "country": "SE",
+      "count": 16
+    },
+    {
+      "country": "CM",
+      "count": 12
+    },
+    {
+      "country": "TW",
+      "count": 11
+    },
+    {
+      "country": "BG",
+      "count": 9
+    },
+    {
+      "country": "CN",
+      "count": 9
+    },
+    {
+      "country": "VE",
+      "count": 8
+    },
+    {
+      "country": "PL",
+      "count": 8
+    },
+    {
+      "country": "DO",
+      "count": 7
+    },
+    {
+      "country": "KH",
+      "count": 7
+    },
+    {
+      "country": "KG",
+      "count": 7
+    },
+    {
+      "country": "AR",
+      "count": 7
+    },
+    {
+      "country": "PY",
+      "count": 6
+    },
+    {
+      "country": "NP",
+      "count": 6
+    },
+    {
+      "country": "NE",
+      "count": 6
+    },
+    {
+      "country": "PE",
+      "count": 6
+    },
+    {
+      "country": "AT",
+      "count": 5
+    },
+    {
+      "country": "LY",
+      "count": 5
+    },
+    {
+      "country": "IR",
+      "count": 5
+    },
+    {
+      "country": "FR",
+      "count": 5
+    },
+    {
+      "country": "SY",
+      "count": 4
+    },
+    {
+      "country": "AL",
+      "count": 4
+    },
+    {
+      "country": "HU",
+      "count": 4
+    },
+    {
+      "country": "CZ",
+      "count": 3
+    },
+    {
+      "country": "GE",
+      "count": 3
+    },
+    {
+      "country": "HN",
+      "count": 3
+    },
+    {
+      "country": "IQ",
+      "count": 2
+    },
+    {
+      "country": "MK",
+      "count": 2
+    },
+    {
+      "country": "PR",
+      "count": 2
+    },
+    {
+      "country": "AM",
+      "count": 2
+    },
+    {
+      "country": "GT",
+      "count": 2
+    },
+    {
+      "country": "PT",
+      "count": 2
+    },
+    {
+      "country": "UZ",
+      "count": 2
+    },
+    {
+      "country": "CL",
+      "count": 2
+    },
+    {
+      "country": "RO",
+      "count": 2
+    },
+    {
+      "country": "KZ",
+      "count": 2
+    },
+    {
+      "country": "PS",
+      "count": 2
+    },
+    {
+      "country": "UG",
+      "count": 2
+    },
+    {
+      "country": "NI",
+      "count": 1
+    },
+    {
+      "country": "QA",
+      "count": 1
+    },
+    {
+      "country": "GQ",
+      "count": 1
+    },
+    {
+      "country": "RS",
+      "count": 1
+    },
+    {
+      "country": "IT",
+      "count": 1
+    },
+    {
+      "country": "MM",
+      "count": 1
+    },
+    {
+      "country": "LT",
+      "count": 1
+    },
+    {
+      "country": "LV",
+      "count": 1
+    },
+    {
+      "country": "NG",
+      "count": 1
+    },
+    {
+      "country": "KM",
+      "count": 1
+    },
+    {
+      "country": "MN",
+      "count": 1
+    },
+    {
+      "country": "ME",
+      "count": 1
+    },
+    {
+      "country": "GH",
+      "count": 1
+    },
+    {
+      "country": "NZ",
+      "count": 1
+    },
+    {
+      "country": "EG",
+      "count": 1
+    },
+    {
+      "country": "GA",
+      "count": 1
+    },
+    {
+      "country": "SL",
+      "count": 1
+    },
+    {
+      "country": "AE",
+      "count": 1
+    },
+    {
+      "country": "SC",
+      "count": 1
+    },
+    {
+      "country": "BE",
+      "count": 1
+    },
+    {
+      "country": "PA",
+      "count": 1
+    },
+    {
+      "country": "MW",
+      "count": 1
+    },
+    {
+      "country": "ZW",
+      "count": 1
+    }
+  ],
+  "anonymity": {
+    "elite": 141,
+    "anonymous": 396,
+    "transparent": 157,
+    "unknown": 1496
+  },
+  "mitm": 3,
+  "tlsCapable": 2190
+}
